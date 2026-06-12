@@ -1,0 +1,10 @@
+{
+  "issuePrefix": "GOOM",
+  "backlogDir": "backlog",
+  "closedDir": "backlog/closed",
+  "backlogIndexFile": "backlog/GOOM Backlog Index.md",
+  "backlogOrderFile": "backlog/GOOM Backlog Order.md",
+  "closedIndexFile": "backlog/closed/Closed Issues Index.md",
+  "specFile": "SPEC.md",
+  "agentsFile": "AGENTS.md"
+}
